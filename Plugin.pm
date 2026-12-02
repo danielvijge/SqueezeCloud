@@ -1128,11 +1128,11 @@ sub toplevel {
 		);
 	}
 
+	$log->debug('toplevel ended.');
+
 	# Add the menu entries from the menu array. It is responsible for calling
 	# the correct method (url) and passing any parameters.
 	$callback->($callbacks);
-
-	$log->debug('toplevel ended.');
 }
 
 # Always end with a 1 to make Perl happy
