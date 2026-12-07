@@ -3,14 +3,14 @@
     <title lang="EN">SoundCloud Plugin</title>
   </details>
   <plugins>
-    <plugin name="SqueezeCloud" version="0.23" minTarget="7.5" maxTarget="*">
+    <plugin name="SqueezeCloud" version="0.23.1-dev" minTarget="7.5" maxTarget="*">
       <title lang="EN">SoundCloud</title>
       <category>musicservices</category>
       <icon>https://raw.githubusercontent.com/danielvijge/SqueezeCloud/master/HTML/EN/plugins/SqueezeCloud/html/images/icon.png</icon>
       <desc lang="EN">Play music from SoundCloud</desc>
-      <url>https://github.com/danielvijge/SqueezeCloud/releases/download/0.23/SqueezeCloud-0.23.zip</url>
+      <url>https://danielvijge.github.io/SqueezeCloud/dev-builds/SqueezeCloud-0.23.1-dev.zip</url>
       <link>https://github.com/danielvijge/SqueezeCloud</link>
-      <sha>be096f045cbfaf77d7459c2594c6119c7a71b710</sha>
+      <sha>81a3ffc482907baa6c9eca19d3c051ce38c7c0f4</sha>
       <creator>Robert Siebert, Daniel Vijge, Robert Gibbon, David Blackman, KwarkLabs</creator>
     </plugin>
   </plugins>
