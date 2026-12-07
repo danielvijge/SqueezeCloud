@@ -40,8 +40,9 @@ use constant API_DEFAULT_ITEMS_COUNT => 50;
 # It is not advisable to increase this value.
 use constant API_MAX_ITEMS => 200;
 
-# Which URLs should we catch when pasted into the "Tune In URL" field? Support main domain and all possible subdomains
-use constant PAGE_URL_REGEXP => qr{^https?://((\S)+\.)?soundcloud\.com/};
+# Which URLs should we catch when pasted into the "Tune In URL" field? Support main domain and all possible subdomains,
+# except feeds.soundcloud.com which can be handled by the Lyrion's native podcast plugin
+use constant PAGE_URL_REGEXP => qr{^https?://(?!feeds\.)((\S)+\.)?soundcloud\.com/};
 
 use constant META_CACHE_TTL => 86400 * 30; # 24 hours x 30 = 30 days
 
